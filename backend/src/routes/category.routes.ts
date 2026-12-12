@@ -1,0 +1,10 @@
+import { Router } from "express";
+import * as controller from "../controllers/category.controller";
+import { asyncHandler } from "../utils/asyncHandler";
+const router = Router();
+router.post("/", asyncHandler(controller.create));
+router.get("/", asyncHandler(controller.list));
+router.get("/:id", asyncHandler(controller.get));
+router.put("/:id", asyncHandler(controller.update));
+router.delete("/:id", asyncHandler(controller.remove));
+export default router;
