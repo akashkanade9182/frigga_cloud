@@ -1,0 +1,77 @@
+.pos-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(340px, 0.9fr);
+  gap: 18px;
+  align-items: start;
+}
+.pos-products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.pos-products .MuiCard-root,
+.pos-products .MuiCardActionArea-root {
+  height: 100%;
+}
+.receipt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+}
+.receipt .MuiTypography-root {
+  font-family: inherit;
+  font-size: 13px;
+}
+.receipt .MuiStack-root {
+  margin: 7px 0;
+}
+@media (max-width: 1000px) {
+  .pos-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pos-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .pos-grid {
+    grid-template-columns: 1fr;
+  }
+  .pos-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .MuiDialog-root,
+  .MuiDialog-root * {
+    visibility: visible !important;
+  }
+  .MuiDialog-root {
+    position: absolute !important;
+    inset: 0 !important;
+  }
+  .MuiDialog-container {
+    height: auto !important;
+    align-items: flex-start !important;
+  }
+  .MuiDialog-paper {
+    box-shadow: none !important;
+    margin: 0 !important;
+    max-width: 80mm !important;
+    width: 80mm !important;
+  }
+  .MuiDialogTitle-root,
+  .MuiDialogActions-root {
+    display: none !important;
+  }
+  .MuiDialogContent-root {
+    padding: 4mm !important;
+  }
+  .receipt {
+    width: 72mm;
+    margin: auto;
+    font-size: 11px;
+  }
+}

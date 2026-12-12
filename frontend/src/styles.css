@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7fa;
+}
+.selector-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #fff4e9 0, transparent 45%), #f6f7f9;
+}
+.selector-wrap {
+  width: min(980px, 100%);
+}
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.choice-card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.choice-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px #1d2b4019;
+}
+.icon-tile {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  background: #fff1e4;
+  color: #e77c27;
+  border-radius: 16px;
+}
+.icon-tile svg {
+  font-size: 29px;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(270px, 1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+.side-stack {
+  display: grid;
+  gap: 18px;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+th {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: #8490a2;
+  font-weight: 700;
+  padding: 12px 10px;
+  border-bottom: 1px solid #edf0f4;
+}
+td {
+  font-size: 13px;
+  padding: 15px 10px;
+  border-bottom: 1px solid #f0f2f5;
+}
+tr:last-child td {
+  border: 0;
+}
+.status {
+  padding: 5px 9px;
+  border-radius: 30px;
+  background: #f1f3f6;
+  font-size: 11px;
+}
+.status.completed {
+  color: #237c58;
+  background: #e8f6ee;
+}
+.status.preparing {
+  color: #a56815;
+  background: #fff4df;
+}
+.status.pending {
+  color: #bc5934;
+  background: #fff0e9;
+}
+.bar {
+  height: 9px;
+  border-radius: 9px;
+  background: #e6ebf1;
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  width: 68%;
+  height: 100%;
+  background: #f28b36;
+  border-radius: 9px;
+}
+.kitchen-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+.kitchen-grid hr {
+  border: 0;
+  border-top: 1px solid #edf0f4;
+  margin: 18px 0 10px;
+}
+@media (max-width: 1000px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+  .side-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .kitchen-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .choice-grid,
+  .side-stack,
+  .kitchen-grid {
+    grid-template-columns: 1fr;
+  }
+  .selector-wrap h3 {
+    font-size: 2.1rem;
+  }
+  .selector-wrap > p {
+    margin-bottom: 28px;
+  }
+  .stats-grid {
+    gap: 10px;
+  }
+  .stats-grid .MuiCardContent-root {
+    padding: 14px;
+  }
+  .stats-grid h5 {
+    font-size: 1.25rem;
+  }
+}
