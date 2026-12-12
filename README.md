@@ -122,3 +122,32 @@ Watch the CafePOS demonstration video: [Open the demo on YouTube](https://youtu.
 - `/api/orders`
 - `/api/notifications`
 - `/api/health`
+
+  ## AI-Assisted Development Activities
+
+**AI Tool Used:** Codex (used as an alternative to Code0 due to connection issues).
+
+The following development activities involved AI-assisted code generation and implementation:
+
+### 1. Backend API Development
+- Used AI assistance to implement Product, Category and Offer CRUD APIs.
+- Generated Mongoose models, controllers, services, routes and Zod validations.
+- Independently reviewed the API logic and verified TypeScript builds.
+
+### 2. Cashier POS and Order Management
+- Used AI assistance to implement cart management, checkout and order processing.
+- Implemented server-side price and discount calculations, unique order token generation and order history.
+- Reviewed the business logic and verified frontend and backend builds.
+
+### 3. Real-Time Kitchen Dashboard
+- Used AI assistance to implement Socket.IO integration for real-time order creation and status synchronization between Cashier and Kitchen dashboards.
+- Reviewed event handling, duplicate prevention and order status update logic.
+
+### 4. Customer Notifications
+- Used AI assistance to implement customer order tracking, browser push notifications and email notifications using Nodemailer and SMTP.
+- Reviewed notification triggers, error handling and customer data privacy.
+
+### Independent Verification
+- Reviewed and understood the AI-generated code before integration.
+- Verified backend TypeScript and frontend TypeScript/Vite builds.
+- Identified runtime testing requirements for API integration, real-time notifications and email delivery.
