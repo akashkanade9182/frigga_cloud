@@ -1,6 +1,8 @@
 # CafePOS
 
 CafePOS is a smart cafe ordering and notification system. It provides cashier workflows for managing a menu and placing orders, a real-time kitchen dashboard for preparing orders, and customer-facing order tracking and notifications.
+frontend:-https://frigga-cloud-cxck30eo3-akashkanade9182s-projects.vercel.app/select-dashboard
+backend:-https://frigga-cloud-1ozg.vercel.app/
 
 ## Features
 
